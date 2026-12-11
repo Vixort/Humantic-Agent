@@ -24,9 +24,12 @@
 
 <br>
 
-<p align="center">
-  <img src="assets/screenshots/work.png" alt="The Work tab: a timeline of everything the AI read, searched and proposed" width="100%">
-</p>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/chat.png" alt="A project chat explaining a bug and waiting for approval"><br><sub>Ask in plain words. It reads first, explains, then waits.</sub></td>
+    <td width="50%"><img src="assets/screenshots/home.png" alt="The project Home page with token and cache usage"><br><sub>Home: tokens, cache hit, open work and backlog for each project.</sub></td>
+  </tr>
+</table>
 
 ## What it does
 

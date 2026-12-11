@@ -24,9 +24,12 @@
 
 <br>
 
-<p align="center">
-  <img src="assets/screenshots/work.png" alt="แท็บ Work: ไทม์ไลน์ทุกอย่างที่ AI อ่าน ค้น และเสนอ" width="100%">
-</p>
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/chat.png" alt="แชตโปรเจกต์อธิบายบั๊กแล้วรออนุมัติ"><br><sub>ถามด้วยภาษาธรรมดา มันอ่านก่อน อธิบาย แล้วรอคุณ</sub></td>
+    <td width="50%"><img src="assets/screenshots/home.png" alt="หน้า Home ของโปรเจกต์ แสดง token และ cache"><br><sub>Home: token, cache hit, งานค้าง และ backlog ของแต่ละโปรเจกต์</sub></td>
+  </tr>
+</table>
 
 ## ทำอะไรได้
 

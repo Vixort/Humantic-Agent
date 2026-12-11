@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="ht" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c9cff"/>
+      <stop offset="1" stop-color="#4f6ef7"/>
+    </linearGradient>
+    <linearGradient id="cc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6472"/>
+      <stop offset="1" stop-color="#3a414d"/>
+    </linearGradient>
+  </defs>
+  <rect width="860" height="360" rx="16" fill="#12151b"/>
+  <text x="40" y="48" fill="#eef1f6" font-size="24" font-weight="700">Prompt cache hit rate — same task, Claude Opus on both</text>
+  <text x="40" y="76" fill="#9aa4b2" font-size="15">Higher is better. More of the prompt is served from the provider's cache, so repeat work is cheaper and faster.</text>
+
+  <!-- axis -->
+  <line x1="300" y1="110" x2="300" y2="300" stroke="#2a2f39" stroke-width="2"/>
+  <line x1="300" y1="300" x2="820" y2="300" stroke="#2a2f39" stroke-width="2"/>
+  <text x="300" y="325" fill="#6b7483" font-size="12">0%</text>
+  <text x="800" y="325" fill="#6b7483" font-size="12">100%</text>
+
+  <!-- Humantic bar: 92% -->
+  <text x="285" y="150" text-anchor="end" fill="#cdd4df" font-size="16" font-weight="600">Humantic</text>
+  <rect x="300" y="128" width="478" height="34" rx="8" fill="url(#ht)"/>
+  <text x="792" y="151" fill="#eef1f6" font-size="16" font-weight="700">92%</text>
+
+  <!-- Claude Code bar: 90% -->
+  <text x="285" y="218" text-anchor="end" fill="#cdd4df" font-size="16" font-weight="600">Claude Code</text>
+  <rect x="300" y="196" width="468" height="34" rx="8" fill="url(#cc)"/>
+  <text x="782" y="219" fill="#eef1f6" font-size="16" font-weight="700">90%</text>
+
+  <text x="40" y="348" fill="#6b7483" font-size="12.5">Measured 2026-12-11 · 3-step coding task · both produced identical, correct code · Humantic Project chat vs plain `claude -p`.</text>
+</svg>

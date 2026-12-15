@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-v0.62.0%20alpha-4f6ef7?style=flat-square"></a>
+  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-v0.62.1%20alpha-4f6ef7?style=flat-square"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-2b2f36?style=flat-square">
   <img alt="Free" src="https://img.shields.io/badge/price-free-2b2f36?style=flat-square">
   <img alt="Bring your own key" src="https://img.shields.io/badge/BYOK-any%20provider-2b2f36?style=flat-square">
@@ -175,7 +175,7 @@ DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together, xAI, Cerebras, Fi
 
 ## Download
 
-**[Humantic 0.62.0 alpha for Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
+**[Humantic 0.62.1 alpha for Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
 
 This is the first public build and has had little testing on other machines, so expect rough edges. The installer is not code-signed yet, so SmartScreen may warn: choose *More info, then Run anyway*. Linux comes later. The app can check for updates itself and backs up your data before installing one.
 

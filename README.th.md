@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="ดาวน์โหลด" src="https://img.shields.io/badge/download-v0.62.0%20alpha-4f6ef7?style=flat-square"></a>
+  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="ดาวน์โหลด" src="https://img.shields.io/badge/download-v0.62.1%20alpha-4f6ef7?style=flat-square"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-2b2f36?style=flat-square">
   <img alt="ใช้ฟรี" src="https://img.shields.io/badge/price-free-2b2f36?style=flat-square">
   <img alt="ใช้ key ของคุณเอง" src="https://img.shields.io/badge/BYOK-any%20provider-2b2f36?style=flat-square">
@@ -175,7 +175,7 @@ DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together, xAI, Cerebras, Fi
 
 ## ดาวน์โหลด
 
-**[Humantic 0.62.0 alpha สำหรับ Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
+**[Humantic 0.62.1 alpha สำหรับ Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
 
 เป็นรุ่นสาธารณะแรก ยังทดสอบกับเครื่องอื่นน้อย อาจมีจุดสะดุด ตัวติดตั้งยังไม่ได้เซ็นรับรอง SmartScreen อาจเตือน ให้เลือก *More info แล้ว Run anyway* Linux จะตามมา แอปตรวจอัปเดตเองได้และสำรองข้อมูลก่อนติดตั้ง
 

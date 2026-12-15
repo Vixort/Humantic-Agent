@@ -14,164 +14,110 @@
 
 <p align="center">
   AI agent ส่วนใหญ่ลืมทุกอย่างเมื่อปิดหน้าต่าง Humantic เก็บความจำ backlog และคลังไฟล์<br>
-  แยกให้ทุกโปรเจกต์ และวาดรูปได้ด้วย ทำงานในเครื่องคุณด้วย key ของคุณเอง<br>
-  ไม่ต้องมีบัญชี ไม่มีเซิร์ฟเวอร์ของ Humantic
+  แยกให้ทุกโปรเจกต์ ส่งงานต่อกันระหว่างแชตได้ และวาดรูปได้ด้วย<br>
+  ทำงานในเครื่องคุณด้วย key ของคุณเอง ไม่ต้องมีบัญชี ไม่มีเซิร์ฟเวอร์ของ Humantic
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/screenshots/chat.png" alt="แชตโปรเจกต์" width="100%">
+  <img src="assets/gifs/fix.gif" alt="แชตโปรเจกต์หาสาเหตุที่ยานเคลื่อนที่เร็วไม่เท่ากัน เสนอการแก้ แล้วผู้ใช้กดใช้ใน Review" width="100%">
+  <br><sub>สั่งในแชตโปรเจกต์ AI อ่านโค้ด อธิบายบั๊ก แล้วการแก้จะรอเป็น diff ในแท็บ <b>Review</b> จนกว่าคุณจะกดใช้</sub>
 </p>
 
-## ต่างจากตัวอื่นตรงไหน
-
-| | |
-| --- | --- |
-| **Master** | ผู้ช่วยหนึ่งคนเหนือทุกโปรเจกต์ มีความจำระยะยาวที่ไม่ถูกล้างเอง แสดงเป็นกราฟที่คุณอ่านและแก้ได้ มอบงานให้แชตโปรเจกต์ ตรวจผล และบอกว่าทุกอย่างอยู่ตรงไหน |
-| **มีแท็บให้ทุกงาน** | แต่ละโปรเจกต์มี Home, Review, Backlog, Work, Files และ Assets ของตัวเอง ไม่ใช่แค่ประวัติแชต |
-| **คุณเลือกว่าจะตรวจแค่ไหน** | อ่านทุกการแก้เป็น diff ก่อน หรือสลับแชตเป็น auto-accept ก็ได้ ไม่ว่าแบบไหน AI จะบอกว่าอ่านและทำอะไรไปบ้าง |
-| **วาดรูปได้** | Hand Draw ให้ AI มีพู่กัน: ลงหมึก เลเยอร์ ฟิลเตอร์ ท่าทาง วาดตามต้นแบบ มันมองงานตัวเองและปรับต่อ |
-| **เอกสาร รวมภาษาไทย** | อ่าน PDF, Word, Excel, PowerPoint เขียนและแก้ PDF กับ Word กรอกฟอร์ม OCR ไทยและอังกฤษ |
-| **เป็นของคุณ** | ใช้ฟรี แชต ความจำ และ key อยู่ในเครื่อง คำขอไปตรงถึงผู้ให้บริการ |
-
-## เดินดูรอบแอป
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/screenshots/home.png" alt="แท็บ Home"><br><b>Home</b><br><sub>โปรเจกต์นี้คืออะไร อะไรยังค้าง และใช้ token เท่าไร พร้อมอัตรา cache</sub></td>
-    <td width="50%" valign="top"><img src="assets/screenshots/backlog.png" alt="แท็บ Backlog"><br><b>Backlog</b><br><sub>งานค้างและบั๊กที่อยู่ข้ามแชต AI เพิ่มรายการได้ และคุณสั่งให้แก้รายการหนึ่งได้</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/screenshots/review.png" alt="แท็บ Review"><br><b>Review</b><br><sub>ทุกการแก้เป็น diff พร้อมสรุปสั้นว่าเปลี่ยนอะไรและทำไม</sub></td>
-    <td width="50%" valign="top"><img src="assets/screenshots/mcp.png" alt="แคตตาล็อก MCP"><br><b>MCP</b><br><sub>34 server สำเร็จรูป (Maps, Notion, GitHub, Stripe, Figma...) ไม่มีอะไรเปิดเอง</sub></td>
-  </tr>
-</table>
-
-## Hand Draw
+## ภาพรวม
 
 <p align="center">
-  <img src="assets/art/the-last-flame.png" alt="การ์ดทาโรต์ The Last Flame วาดด้วย Hand Draw" height="440">
-  &nbsp;&nbsp;
-  <img src="assets/art/draw-from-reference.png" alt="วาดตามรูปต้นแบบที่แนบ" height="440">
-  <br><sub>ซ้าย: วาดจาก prompt ขวา: วาดตามรูปที่แนบ (ตัวละครเป็นลิขสิทธิ์ของเจ้าของ แสดงเพื่อสาธิตเครื่องมือเท่านั้น)</sub>
+  <img src="assets/overview.th.svg" alt="คุณคุยกับ Master ซึ่งมอบงานให้แชตโปรเจกต์และแชตทั่วไป ทุกอย่างอยู่ในเครื่องคุณ และคำขอส่งตรงถึง provider ของคุณ" width="100%">
 </p>
+
+ความสามารถพื้นฐานที่ agent ทั่วไปมี (อ่านและแก้ไฟล์ เทอร์มินัล ค้นเว็บ MCP สกิล) มีครบ ด้านล่างนี้คือเฉพาะสิ่งที่ agent อื่นส่วนใหญ่ไม่มี
+
+## Master: ผู้ช่วยหนึ่งตัวที่ดูแลทุกโปรเจกต์
+
+<p align="center">
+  <img src="assets/gifs/master.gif" alt="ผู้ใช้ขอให้ Master เพิ่มเมนูหยุดเกม Master มอบงานให้แชต Space Shooter ซึ่งลงมือทำ แล้ว Master ตรวจและรายงานกลับ" width="100%">
+  <br><sub>คุณบอก Master แล้ว Master ส่งงานให้แชตโปรเจกต์ที่ใช่ รอจนเสร็จ ตรวจผล แล้วบอกคุณ</sub>
+</p>
+
+- **แจกงานและตรวจงานให้** Master มอบงานให้แชตโปรเจกต์ ติดตามทีละขั้น ตรวจการแก้ แล้วอนุมัติหรือส่งกลับมาให้คุณตัดสิน
+- **ทำทีละเรื่อง** Master แยกแต่ละเรื่องและแต่ละกลุ่มงานออกจากกัน คำถามใหม่จึงไม่ปนกับเรื่องก่อนหน้า
+- **มีความรู้สึกที่ช่วยกำหนดคำตอบ** ก่อนตอบ Master ประเมินว่าเข้าใจคุณแค่ไหน มั่นใจแค่ไหน และเรื่องคล้ายกันเคยจบอย่างไร ถ้างงจะถามคุณแทนการเดา
+- **มีเบราว์เซอร์ของตัวเอง** ค้น อ่าน และคลิกในหน้าเว็บได้ คุณดูอยู่ได้ เข้าไปทำแทน หรือล็อกอินให้ได้
+- **ตั้งเวลาและเตือน** Master เสนองานที่รันตามเวลาและแจ้งเตือนคุณได้ และมีกล่องข้อความสรุปสิ่งที่เกิดขึ้น
+
+## ความจำที่ทำงานเหมือนสมอง
+
+<p align="center">
+  <img src="assets/gifs/memory.gif" alt="กราฟความจำของ Master ที่โตขึ้นตลอด 30 วัน แล้วเปิดดูความจำหนึ่งพร้อมความแข็งแรงและเส้นเชื่อม" width="100%">
+  <br><sub>ความจำของ Master แสดงเป็นกราฟ เล่นย้อนดูได้ตลอดเดือนที่ผ่านมา คลิกความจำเพื่อดูความแข็งแรง เส้นเชื่อม และประวัติ</sub>
+</p>
+
+- **ไม่ถูกล้างเอง** ความจำของ Master อยู่ในฐานข้อมูลแยกของตัวเอง อยู่ข้ามทุกแชตและทุกการอัปเดต
+- **แข็งแรงขึ้นและจางลง** ความจำที่ใช้บ่อยจะแข็งแรงขึ้น ที่ไม่ได้ใช้จะค่อยๆ จางลง Master รวมความจำที่เกี่ยวกันและจัดให้เป็นระเบียบ
+- **คุณอ่านและแก้ได้** ดูเป็นกราฟ รายการ หรือตาราง ค้นหา ย้อนดูวันไหนก็ได้ ปักหมุดหรือเลิกใช้ความจำ และส่งออกเป็นไฟล์
+
+## ทุกโปรเจกต์มีแท็บของตัวเอง
+
+<p align="center">
+  <img src="assets/gifs/tour.gif" alt="คลิกไล่ดูแท็บ Home, Review, Backlog, Work และ Files ของโปรเจกต์" width="100%">
+</p>
+
+| แท็บ | ได้อะไร |
+| --- | --- |
+| **Home** | โปรเจกต์นี้คืออะไร มีอะไรค้าง และใช้ token ไปเท่าไร พร้อมอัตรา cache hit |
+| **Review** | ทุกการแก้เป็น diff พร้อมโน้ตสั้นๆ ว่าแก้อะไร ทำไม และตรวจยังไง เลือกได้ต่อแชตว่าใครตรวจ: คุณ, Master หรือไม่ต้องตรวจ (auto-accept) |
+| **Backlog** | งานค้างและบั๊กที่รู้แล้ว อยู่ข้ามแชต AI เพิ่มรายการได้ แก้ให้เมื่อคุณสั่ง และต้องใส่เหตุผลทุกครั้งที่ลบ |
+| **Work** | ไทม์ไลน์สดของทุกขั้นตอนและ token ที่ใช้ |
+| **Files** | โน้ตของโปรเจกต์ใน `.humantic/` แชตใหม่จึงรู้จักโปรเจกต์ทันที คุณอ่านและแก้ได้ |
+| **Assets** | คลังรูปและเอกสาร มีโฟลเดอร์และแท็ก ไฮไลต์และจดโน้ตบน PDF ได้ หน้าสแกนอ่านด้วย OCR ไทยและอังกฤษ |
+| **Versions** | ประวัติ Git บอกว่าใครทำอะไร (คุณ เพื่อน หรือ AI) และตามหลังอยู่กี่ commit ถ้าเปิดใช้ AI เขียนบันทึกเวอร์ชันและฝากข้อความถึงเพื่อนได้ |
+
+แผนงานเขียนเป็นหน้า HTML ให้คุณอ่านและอนุมัติก่อนเริ่มทำ
+
+## Hand Draw: AI มีพู่กัน
+
+<p align="center">
+  <img src="assets/gifs/draw.gif" alt="AI วาดประภาคารตอนกลางคืนทีละเลเยอร์ในแท็บ Hand Draw" width="100%">
+  <br><sub>"วาดประภาคารริมทะเลตอนกลางคืน" ภาพค่อยๆ ขึ้นทีละเลเยอร์ และ AI มองงานตัวเองก่อนจบ</sub>
+</p>
+
+<p align="center">
+  <img src="assets/art/the-last-flame.png" alt="The Last Flame ไพ่ทาโรต์ที่วาดด้วย Hand Draw" height="380">
+  &nbsp;&nbsp;
+  <img src="assets/art/draw-from-reference.png" alt="วาดตามรูปต้นแบบที่แนบมา" height="380">
+  <br><sub>ซ้าย: วาดจากคำสั่ง ขวา: วาดตามรูปที่แนบมา (ตัวละครเป็นของเจ้าของลิขสิทธิ์ ใช้เพื่อสาธิตเครื่องมือเท่านั้น)</sub>
+</p>
+
+มีเลเยอร์ หมึก ฟิลเตอร์ ท่าทางและภาพอ้างอิงกายวิภาค วาดตามรูปที่แนบ คอมเมนต์บนรูป และประวัติทุกเวอร์ชัน
+
+## เอกสาร รวมภาษาไทย
+
+- **เขียน PDF และ Word** จาก Markdown ภาษาไทยออกมาถูกต้อง นำเข้าฟอนต์เองหรือใช้ฟอนต์ในเครื่องได้ และฝังฟอนต์ไว้ในไฟล์
+- **แก้ PDF เดิม** โดยหน้าตาเหมือนเดิม: เปลี่ยนคำหรือกรอกฟอร์ม แล้วหน้ายังดูเหมือนต้นฉบับ
+- **อ่าน** PDF, Word, Excel และ PowerPoint และ OCR หน้าสแกนภาษาไทยและอังกฤษ
+
+## เครื่องมือสื่อ
+
+- ดูข้อมูลและดาวน์โหลดวิดีโอ อ่านโพสต์และคอมเมนต์ (รวม Facebook ผ่านเบราว์เซอร์)
+- คำบรรยาย หรือถอดเสียงเป็นข้อความที่รันในเครื่องคุณเอง และดึงภาพนิ่งจากช่วงไหนก็ได้
+- ถ้าเว็บต้องล็อกอิน แอปจะบอกและเปิดหน้าล็อกอินให้
+
+## ใช้แพ็กเกจที่คุณจ่ายอยู่แล้ว
+
+นอกจาก API key แล้ว Humantic ล็อกอินด้วย **แพ็กเกจ ChatGPT** หรือทำงานผ่าน **Claude Code ที่คุณติดตั้งเอง** ได้ ใช้ subscription ที่มีอยู่แล้วทำงานได้เลย
+
+API key จาก DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together, xAI, Cerebras, Fireworks, DeepInfra, Moonshot, Z.ai, MiniMax, NVIDIA NIM, Hugging Face, SambaNova, Nebius, Ollama Cloud, TokenMe, Ollama และ LM Studio ในเครื่อง หรือ API ที่เข้ากันได้กับ OpenAI เลือกโมเดลได้ต่อแชต
 
 ## วัด cache จริง
 
-งานโค้ด 3 ขั้นเหมือนกัน ใช้ Claude Opus ทั้งสองฝั่ง ได้ผลลัพธ์ถูกต้องเหมือนกัน
+งานเขียนโค้ดสามขั้นเหมือนกัน ใช้ Claude Opus ทั้งสองฝั่ง ได้ผลลัพธ์ถูกต้องเหมือนกัน
 
 <p align="center">
-  <img src="assets/cache-benchmark.svg" alt="อัตรา cache: Humantic 92% Claude Code 90%" width="100%">
+  <img src="assets/cache-benchmark.svg" alt="Prompt cache hit: Humantic 92%, Claude Code 90%" width="100%">
 </p>
 
-<sub>วัดหนึ่งครั้ง 2026-12-11 Humantic ประสานงานหลายขั้นต่อคำขอ จำนวน token รวมในงานนี้จึงมากกว่า CLI เปล่า และเรากำลังแก้เรื่องนี้</sub>
-
-## เครื่องมือทั้งหมด
-
-ราวหนึ่งร้อยตัว แบ่งเป็นกลุ่ม แชตโปรเจกต์ใช้กลุ่มแรก ๆ ส่วน Master มีเพิ่มอีกกลุ่ม และยังมีเครื่องมือจาก MCP server เพิ่มได้อีก
-
-<details>
-<summary><b>อ่านและแก้โปรเจกต์</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `list_project` `search_project` `read_project_file` | เปิดดู ค้น และอ่านไฟล์ (สูงสุด 8 ไฟล์ต่อครั้ง) |
-| `propose_file_change` | สร้างหรือแก้ไฟล์ได้ถึง 8 ไฟล์ แสดงเป็น diff |
-| `change_note` | เขียนสรุปสั้นสำหรับตรวจ: เปลี่ยนอะไร เพราะอะไร ตรวจอย่างไร |
-| `propose_command` `run_command` `run_shell` | เสนอคำสั่ง รันคำสั่งที่กฎของคุณอนุญาต หรือใช้เทอร์มินัลของโปรเจกต์ (WSL บน Windows) |
-| `preview_page` | เปิดหน้าของโปรเจกต์ในเบราว์เซอร์ที่ซ่อนอยู่ แล้วส่งภาพหน้าจอ ข้อผิดพลาดใน console และ log ของเซิร์ฟเวอร์กลับมา |
-| `ask_user` | ถามคุณพร้อมตัวเลือกเมื่อมีเรื่องที่มีแต่คุณที่ตัดสินได้ |
-| `task_plan` `plan_read` `plan_patch` `plan_submit` | ร่างแผน HTML อ่าน แก้ แล้วส่งให้คุณอนุมัติ |
-
-</details>
-
-<details>
-<summary><b>ความจำและบริบท</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `memory_write` `memory_edit` `memory_read` | โน้ตของโปรเจกต์ใน `.humantic/` คุณอ่านและแก้เองได้ |
-| `recall` `remember` | ความจำระยะยาวของ Master: ระลึกถึงสิ่งที่เกี่ยวข้อง หรือจดข้อเท็จจริง |
-| `memory_find` `memory_thread` `memory_web` | ค้นความจำด้วยข้อความ แผนที่ หรือวันที่ เชื่อมความจำสองชิ้นพร้อมเหตุผล และจัดกลุ่มเป็น web |
-| `memory_read` `memory_write` | (Master) อ่านหรือเขียนความจำหนึ่งชิ้น |
-| `conversation_search` | ค้นสิ่งที่เคยพูดไว้ก่อนหน้าในแชตนี้ |
-| `topic_new` | เริ่มหัวข้อใหม่เมื่อคุณเปลี่ยนเรื่อง หัวข้อเก่าถูกสรุปและยังค้นได้ |
-| `home` | อ่านตัวเลขในหน้า Home และเขียนข้อความ About กับโน้ต |
-| `backlog` | `list` `add` `update` `delete` `summary`: งานค้างและปัญหาที่รู้ |
-
-</details>
-
-<details>
-<summary><b>เอกสารและไฟล์</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `read_document` | อ่านไฟล์ PDF, Word, Excel และ PowerPoint ที่แนบมา |
-| `document` | `create` `convert` `edit` `fields` `fill` `look`: เขียน PDF และ Word จาก Markdown แก้และกรอกไฟล์เดิม โดยคงหน้าตาเดิม |
-| `assets` | `list` `search` `read` `view` `add` `update` `move` `delete` `highlight` `note`: คลังไฟล์ของโปรเจกต์ พร้อม OCR ภาษาไทยและอังกฤษ |
-| `media` | `info` `download` `post` `comments` `transcript` `frames`: วิดีโอ โพสต์ คำบรรยายหรือถอดเสียงในเครื่อง และภาพนิ่ง |
-
-</details>
-
-<details>
-<summary><b>เว็บและเบราว์เซอร์</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `web_search` `web_read` `web_extract` | ค้น อ่านหน้าเว็บ ดึงข้อมูลเฉพาะ คำตอบแสดงทุกแหล่งที่มา |
-| `browser_search` `browser_open` `browser_read` `browser_screenshot` | เบราว์เซอร์ของ Master: เปิดและอ่านหน้าเว็บ |
-| `browser_click` `browser_type` `browser_press` `browser_scroll` `browser_back` `browser_tab` `browser_wait` `browser_download` | ลงมือบนหน้าเว็บ คุณดู เข้าควบคุม หรือล็อกอินแทนมันได้ |
-
-</details>
-
-<details>
-<summary><b>Hand Draw</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `draw_open` | สร้าง เปิด หรือสลับภาพวาด |
-| `draw_ink` `draw_apply` `draw_render` | ลงหมึกและรูปทรง ใส่การแก้และฟิลเตอร์ แล้วเรนเดอร์หน้า |
-| `draw_trace` `draw_reference` | วาดตามรูปที่คุณแนบ ดึงท่าทางและไกด์อนาโตมี่ |
-| `draw_look` `draw_zoom` `draw_inspect` `draw_check` | มองงานของตัวเอง ซูม วัดสัดส่วน และตรวจกับสิ่งที่ขอ |
-| `draw_style` `draw_comment` `draw_history` `draw_export` | บันทึกและใช้สไตล์ซ้ำ คอมเมนต์บนภาพ ย้อนดูประวัติ ส่งออก |
-
-</details>
-
-<details>
-<summary><b>สกิลและการทำงานร่วมกัน</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `skill_search` `skill_use` `skill_propose` | หาและทำตามสกิล (มีให้ 77 ตัว) หรือเสนอสกิลใหม่ |
-| `team` | `status` `read` `draft` `send`: เวอร์ชันและโน้ตสำหรับทำงานกับคนอื่น |
-
-</details>
-
-<details>
-<summary><b>Master: ดูแลโปรเจกต์ทั้งหมด</b></summary>
-<br>
-
-| เครื่องมือ | ทำอะไร |
-| --- | --- |
-| `project_list` `project_session_create` `project_memory_read` | ดูโปรเจกต์ เริ่มแชตในโปรเจกต์ และอ่านความจำของมัน |
-| `assign_create` `assign_step` `assign_status` `assign_list` `assign_complete` `assign_cancel` | มอบงานให้แชตโปรเจกต์และติดตามจนเสร็จ |
-| `review_list` `review_read` `review_report` `review_decide` `review_escalate` | ตรวจงานของแชต อนุมัติ หรือส่งกลับมาให้คุณ |
-| `group_create` `group_focus` `group_update` `group_list` `group_note` `group_propose_merge` `group_propose_split` | รวมงานที่เกี่ยวกันไว้ด้วยกันและทำทีละเรื่อง |
-| `schedule_list` `schedule_propose` | เสนอและจัดการงานตามเวลา |
-| `master_list_files` `master_read_file` `master_search_files` `master_write_file` | ไฟล์ของ Master ทุกการเขียนเก็บภาพก่อน/หลังไว้ให้ย้อนกลับ |
-
-</details>
-
-## ผู้ให้บริการโมเดล
-
-DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together, xAI, Cerebras, Fireworks, DeepInfra, Moonshot, Z.ai, MiniMax, NVIDIA NIM, Hugging Face, SambaNova, Nebius, Ollama Cloud, TokenMe, Ollama และ LM Studio ในเครื่อง, API ที่เข้ากันได้กับ OpenAI, แพ็กเกจ ChatGPT ของคุณ หรือ Claude Code ของคุณเอง เลือกโมเดลแยกได้ทุกแชต
+<sub>วัดหนึ่งรอบ 2026-12-11 Humantic ทำงานประสานมากกว่าต่อคำขอ จำนวน token รวมของงานนี้จึงสูงกว่า CLI เปล่า เรากำลังปรับปรุงอยู่</sub>
 
 ## ดาวน์โหลด
 
@@ -205,4 +151,4 @@ DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together, xAI, Cerebras, Fi
 
 ใช้ฟรีทั้งงานส่วนตัวและงานบริษัท ห้ามคัดลอก ดัดแปลง ทำวิศวกรรมย้อนกลับ หรือแจกจ่ายต่อ ดู [LICENSE.txt](LICENSE.txt)
 
-<sub>ภาพหน้าจอใช้โปรเจกต์ตัวอย่างที่เป็นข้อมูลสมมติและโมเดลจำลองในเครื่อง © 2026 The Humantic authors</sub>
+<sub>GIF อัดจากแอปจริง ใช้โปรเจกต์ตัวอย่างที่เป็นข้อมูลสมมติและโมเดลจำลองในเครื่อง © 2026 The Humantic authors</sub>

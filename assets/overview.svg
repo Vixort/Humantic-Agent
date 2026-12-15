@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="orb" x1="0.3" y1="0.2" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#b9bec8"/>
+      <stop offset="1" stop-color="#4a505c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c9cff"/>
+      <stop offset="1" stop-color="#4f6ef7"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#6b7483"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" rx="18" fill="#101318"/>
+
+  <!-- Title -->
+  <text x="40" y="50" fill="#eef1f6" font-size="24" font-weight="700">How Humantic fits together</text>
+  <text x="40" y="76" fill="#9aa4b2" font-size="14">One assistant that remembers, many chats that do the work, all on your computer.</text>
+
+  <!-- Your computer outline -->
+  <rect x="24" y="100" width="912" height="340" rx="16" fill="none" stroke="#2f3644" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <text x="44" y="124" fill="#6b7483" font-size="12" letter-spacing="1.5">YOUR COMPUTER · CHATS, MEMORY AND KEYS STAY HERE</text>
+
+  <!-- You -->
+  <g transform="translate(48,220)">
+    <rect width="120" height="110" rx="14" fill="#171b22" stroke="#2a303b"/>
+    <circle cx="60" cy="38" r="14" fill="#3a4150"/>
+    <path d="M34 80c4-14 14-20 26-20s22 6 26 20" fill="#3a4150"/>
+    <text x="60" y="100" text-anchor="middle" fill="#eef1f6" font-size="15" font-weight="600">You</text>
+  </g>
+  <line x1="170" y1="275" x2="214" y2="275" stroke="#6b7483" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="108" y="352" text-anchor="middle" fill="#6b7483" font-size="11">talk to Master, or open</text>
+  <text x="108" y="367" text-anchor="middle" fill="#6b7483" font-size="11">any chat yourself</text>
+
+  <!-- Master -->
+  <g transform="translate(218,140)">
+    <rect width="300" height="236" rx="14" fill="#171b22" stroke="#3b4660"/>
+    <circle cx="34" cy="34" r="16" fill="url(#orb)"/>
+    <text x="60" y="32" fill="#eef1f6" font-size="18" font-weight="700">Master</text>
+    <text x="60" y="51" fill="#9aa4b2" font-size="12">one assistant above every project</text>
+    <g font-size="13" fill="#cdd4df">
+      <rect x="18" y="72" width="264" height="28" rx="8" fill="#1e2430"/><text x="32" y="91">🧠  Long-term memory, shown as a graph</text>
+      <rect x="18" y="106" width="264" height="28" rx="8" fill="#1e2430"/><text x="32" y="125">📋  Hands out work and checks the result</text>
+      <rect x="18" y="140" width="264" height="28" rx="8" fill="#1e2430"/><text x="32" y="159">🌐  Its own browser for the web</text>
+      <rect x="18" y="174" width="264" height="28" rx="8" fill="#1e2430"/><text x="32" y="193">⏰  Schedules, reminders, an inbox</text>
+    </g>
+  </g>
+  <line x1="520" y1="230" x2="566" y2="200" stroke="#6b7483" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="520" y1="270" x2="566" y2="300" stroke="#6b7483" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="522" y="256" fill="#6b7483" font-size="11">assigns</text>
+
+  <!-- Project chats -->
+  <g transform="translate(570,140)">
+    <rect width="346" height="124" rx="14" fill="#171b22" stroke="#2a303b"/>
+    <text x="18" y="30" fill="#eef1f6" font-size="16" font-weight="700">📁  Project chats</text>
+    <text x="18" y="50" fill="#9aa4b2" font-size="12">one per folder, each with its own tabs</text>
+    <g font-size="12" fill="#cdd4df">
+      <rect x="18" y="64" width="50" height="22" rx="11" fill="#232a36"/><text x="43" y="79" text-anchor="middle">Home</text>
+      <rect x="74" y="64" width="58" height="22" rx="11" fill="#232a36"/><text x="103" y="79" text-anchor="middle">Review</text>
+      <rect x="138" y="64" width="62" height="22" rx="11" fill="#232a36"/><text x="169" y="79" text-anchor="middle">Backlog</text>
+      <rect x="206" y="64" width="50" height="22" rx="11" fill="#232a36"/><text x="231" y="79" text-anchor="middle">Work</text>
+      <rect x="262" y="64" width="46" height="22" rx="11" fill="#232a36"/><text x="285" y="79" text-anchor="middle">Files</text>
+      <rect x="18" y="92" width="56" height="22" rx="11" fill="#232a36"/><text x="46" y="107" text-anchor="middle">Assets</text>
+      <rect x="80" y="92" width="76" height="22" rx="11" fill="#232a36"/><text x="118" y="107" text-anchor="middle">Versions</text>
+      <rect x="162" y="92" width="96" height="22" rx="11" fill="#232a36"/><text x="210" y="107" text-anchor="middle">HTML plans</text>
+    </g>
+  </g>
+  <g transform="translate(570,276)">
+    <rect width="346" height="100" rx="14" fill="#171b22" stroke="#2a303b"/>
+    <text x="18" y="30" fill="#eef1f6" font-size="16" font-weight="700">💬  Normal chats</text>
+    <text x="18" y="50" fill="#9aa4b2" font-size="12">for everything that is not a code folder</text>
+    <g font-size="12" fill="#cdd4df">
+      <rect x="18" y="64" width="84" height="22" rx="11" fill="#232a36"/><text x="60" y="79" text-anchor="middle">Hand Draw</text>
+      <rect x="108" y="64" width="84" height="22" rx="11" fill="#232a36"/><text x="150" y="79" text-anchor="middle">PDF · Word</text>
+      <rect x="198" y="64" width="64" height="22" rx="11" fill="#232a36"/><text x="230" y="79" text-anchor="middle">Media</text>
+      <rect x="268" y="64" width="62" height="22" rx="11" fill="#232a36"/><text x="299" y="79" text-anchor="middle">Thai OCR</text>
+    </g>
+  </g>
+
+
+  <!-- Provider -->
+  <line x1="480" y1="440" x2="480" y2="474" stroke="#6b7483" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="492" y="462" fill="#6b7483" font-size="11">straight to the provider · no Humantic server</text>
+  <rect x="140" y="478" width="680" height="56" rx="14" fill="url(#accent)"/>
+  <text x="480" y="502" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">Your model, your key</text>
+  <text x="480" y="522" text-anchor="middle" fill="#e6ebff" font-size="12">DeepSeek · OpenAI · Gemini · OpenRouter · Groq · Mistral · ChatGPT plan · Claude Code · Ollama · LM Studio · …</text>
+</svg>

@@ -4,8 +4,6 @@
 
 This guide shows how to use every part of Humantic, step by step. Each section starts with the short version; read on only if you need the details.
 
-> **Version note.** Voice typing, AI setup, files in the chat, `/clear`, `/setup-project` and the Jarvis character (sections 5–9 and 12) come with the next release after 0.62.1.
-
 - [1. Get started in five minutes](#1-get-started-in-five-minutes)
 - [2. The screen](#2-the-screen)
 - [3. Three kinds of chat](#3-three-kinds-of-chat)

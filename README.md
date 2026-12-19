@@ -33,6 +33,8 @@
 
 The everyday agent things (reading and editing files, a terminal, web search, MCP, skills) are all there. Below is only what you will not find in most other agents.
 
+**New here? Read the [user guide](docs/guide/README.md)**: every feature and command, step by step, with pictures.
+
 ## Master: one assistant above every project
 
 <p align="center">

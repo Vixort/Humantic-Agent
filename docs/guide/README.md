@@ -42,7 +42,7 @@ This guide shows how to use every part of Humantic, step by step. Each section s
 | **Left sidebar** | New chat, Open a project, search, your chats, and links to **MCP**, **Skills**, **Characters** and **Settings**. The top-hat stickman is the app's mark. |
 | **Center** | The open chat. A project chat has tabs on top (Home, Chat, Review, Backlog, Work, Files, Assets, and Versions when the folder uses Git). |
 | **Right panel** | **Master**, the assistant that stays with you across every chat. Collapse it to a rail with the arrow at its top. |
-| **Message box** | `+` adds pictures, documents or a link · **Plan** asks for a plan first · 🎤 voice typing · the model picker · Send. |
+| **Message box** | `+` adds pictures, documents or a link · **Plan** (Off, Auto or Always) · 🎤 voice typing · the model picker · Send. |
 
 Everything moves softly (messages rise in, menus open from where you click). If you prefer no motion, turn on *reduce motion* in your system settings: the app follows it.
 
@@ -54,7 +54,7 @@ Everything moves softly (messages rise in, menus open from where you click). If 
 | **Project chat** | Work on a folder: read and change files, run commands, test. | Semi-brain |
 | **Master** | Your continuous assistant: remembers you, hands work to project chats, checks it, runs schedules. | Brain |
 
-**Plan mode.** Turn on **Plan** (or type `/plan …`) and the AI writes an HTML plan you can read, comment on step by step and confirm before anything is done.
+**Plan mode.** Set **Plan** to *Always*, or to *Auto* so the AI plans large or risky work by itself; the chat remembers it. Or type `/plan …`. Then the AI writes an HTML plan you can read, comment on step by step and confirm before anything is done.
 
 **Who reviews changes** (Chat settings, the sliders icon at the top of a chat): *You review* (every change waits in Review), *Master reviews*, or *Auto-accept*.
 
@@ -192,6 +192,14 @@ It changes no project files. Every new chat in this project starts already knowi
 - **Feelings.** Master weighs how well it understood you and how sure it is; when unsure it asks.
 - **Browser.** Master can search and read the web in its own browser (`/browser`); you can watch or take over.
 - **Schedules and inbox.** Master can propose jobs at set times (`/task`) and keeps an inbox of what happened (`/inbox`).
+
+- **On your screen.** Turn on **Settings → On screen** and Master floats over your programs. `Ctrl+Alt+Space` to ask, `Ctrl+Alt+H` to hide, `Ctrl+Alt+A` to drag a box around something and ask about it. Buttons on the screen show their key (`Ctrl+Alt+1` to `9`).
+- **Using your programs.** Two more switches there let Master see your programs and work in them. You allow each program; it asks before it sends, buys or deletes, and stops when you move the mouse or type. It can also keep a job to repeat, watch a window, and tidy a folder with undo.
+- **Talk while it works.** Ask how it is going, correct it, pause it, or queue the next job.
+
+  ![Master on the screen](../../assets/gifs/overlay.gif)
+
+  Tested on Linux (Hyprland only); new on Windows. Games need borderless mode, and sending input into a game may break its rules.
 
 <a id="voice-calls"></a>**Voice.** Press **Voice** in Master's message box. In *Call only* mode Master waits for its name, listens to your request, repeats it, and on "yes" does it and reads the answer aloud. Choose the hearing and speaking models in **Voice models**.
 

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="ดาวน์โหลด" src="https://img.shields.io/badge/download-v0.70.3%20alpha-4f6ef7?style=flat-square"></a>
+  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="ดาวน์โหลด" src="https://img.shields.io/badge/download-v0.74.0%20alpha-4f6ef7?style=flat-square"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-2b2f36?style=flat-square">
   <img alt="ใช้ฟรี" src="https://img.shields.io/badge/price-free-2b2f36?style=flat-square">
   <img alt="ใช้ key ของคุณเอง" src="https://img.shields.io/badge/BYOK-any%20provider-2b2f36?style=flat-square">
@@ -58,6 +58,20 @@
 - **ไม่ถูกล้างเอง** ความจำของ Master อยู่ในฐานข้อมูลแยกของตัวเอง อยู่ข้ามทุกแชตและทุกการอัปเดต
 - **แข็งแรงขึ้นและจางลง** ความจำที่ใช้บ่อยจะแข็งแรงขึ้น ที่ไม่ได้ใช้จะค่อยๆ จางลง Master รวมความจำที่เกี่ยวกันและจัดให้เป็นระเบียบ
 - **คุณอ่านและแก้ได้** ดูเป็นกราฟ รายการ หรือตาราง ค้นหา ย้อนดูวันไหนก็ได้ ปักหมุดหรือเลิกใช้ความจำ และส่งออกเป็นไฟล์
+
+## Master บนหน้าจอของคุณ
+
+<p align="center">
+  <img src="assets/gifs/overlay.gif" alt="Master วางตัวจับเวลาบนเดสก์ท็อป ถามก่อนส่งอีเมล และจัดโฟลเดอร์" width="100%">
+</p>
+
+เปิดใน **Settings → On screen** แล้ว Master จะลอยอยู่เหนือโปรแกรมของคุณ
+
+- **ถามได้จากทุกที่** กด `Ctrl+Alt+Space` เพื่อพิมพ์หรือพูด วางตัวจับเวลา รายการ กราฟ และโน้ตบนจอได้ และเขียนวิดเจ็ตเองได้
+- **ชี้ให้ดูหรือทำให้เลย** ชี้ปุ่มที่ต้องกด หรือคลิกและพิมพ์แทนคุณ คุณอนุญาตทีละโปรแกรม และมันถามก่อนส่ง ซื้อ หรือลบ
+- **คุณคุมอยู่เสมอ** ขยับเมาส์แล้วมันหยุด
+
+ทดสอบบน Linux (Hyprland) แล้ว ส่วน Windows ยังใหม่ อาจมีจุดที่ไม่เรียบร้อย
 
 ## ทุกโปรเจกต์มีแท็บของตัวเอง
 
@@ -123,7 +137,7 @@ API key จาก DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together,
 
 ## ดาวน์โหลด
 
-**[Humantic 0.70.3 alpha สำหรับ Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
+**[Humantic 0.74.0 alpha สำหรับ Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
 
 เป็นรุ่นสาธารณะแรก ยังทดสอบกับเครื่องอื่นน้อย อาจมีจุดสะดุด ตัวติดตั้งยังไม่ได้เซ็นรับรอง SmartScreen อาจเตือน ให้เลือก *More info แล้ว Run anyway* Linux จะตามมา แอปตรวจอัปเดตเองได้และสำรองข้อมูลก่อนติดตั้ง
 

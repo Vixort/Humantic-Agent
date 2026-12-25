@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-v0.70.3%20alpha-4f6ef7?style=flat-square"></a>
+  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-v0.74.0%20alpha-4f6ef7?style=flat-square"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-2b2f36?style=flat-square">
   <img alt="Free" src="https://img.shields.io/badge/price-free-2b2f36?style=flat-square">
   <img alt="Bring your own key" src="https://img.shields.io/badge/BYOK-any%20provider-2b2f36?style=flat-square">
@@ -58,6 +58,20 @@ The everyday agent things (reading and editing files, a terminal, web search, MC
 - **Never resets itself.** Master's memory lives in its own database and is kept across every chat and every update.
 - **Strengthens and fades.** Memories used often get stronger; unused ones fade. Master folds related memories together and keeps them in order.
 - **Yours to read and edit.** Browse it as a graph, a list or a table, search it, look back to any day, pin or retire a memory, and export it to a file.
+
+## Master on your screen
+
+<p align="center">
+  <img src="assets/gifs/overlay.gif" alt="Master draws a timer on the desktop, asks before it sends an email, and tidies a folder" width="100%">
+</p>
+
+Turn it on in **Settings → On screen** and Master floats over your programs.
+
+- **Ask from anywhere.** `Ctrl+Alt+Space` to type or talk. It places timers, lists, charts and notes on the screen, and can write its own widgets.
+- **It shows, or it does.** It points at the button you need, or clicks and types for you. You allow each program, and it asks before it sends, buys or deletes.
+- **You stay in charge.** Move the mouse and it stops.
+
+Tested on Linux (Hyprland); new on Windows, so expect rough edges.
 
 ## Every project gets its own tabs
 
@@ -123,7 +137,7 @@ Same three-step coding task, Claude Opus on both sides, same correct result.
 
 ## Download
 
-**[Humantic 0.70.3 alpha for Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
+**[Humantic 0.74.0 alpha for Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
 
 This is the first public build and has had little testing on other machines, so expect rough edges. The installer is not code-signed yet, so SmartScreen may warn: choose *More info, then Run anyway*. Linux comes later. The app can check for updates itself and backs up your data before installing one.
 

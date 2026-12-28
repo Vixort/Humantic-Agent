@@ -233,6 +233,15 @@ Changing or deleting Master's character only happens when you confirm it, and ca
 
 ![Hand Draw](../../assets/gifs/draw.gif)
 
+**VFX textures.** In a Project chat, ask for the effect, its size and where to save it, for example: `Make a 16-frame blue lightning flipbook with Hand Draw, transparent, 4×4 sheet, 1024×1024, and save it to art/Lightning.png`.
+
+- **Flipbooks:** a page with frames has a timeline. Press Play, change keyframes, and export a sprite sheet or GIF.
+- **As in a game** (the controller button under the drawing): see added light over black, grey and white, or move a lamp over a material.
+- **Repeat 3 × 3** (the grid button): check a seamless texture for seams.
+- **Materials:** ask for normal, roughness and metalness maps, or press **Save the maps**.
+- **Templates:** change the colour, seed or size of one page in its panel, and the page is made again.
+- **Speed:** smoke and glow use the graphics card. Change it in Settings → Chats → Hand Draw pixels.
+
 ## 14. Models and providers
 
 - **Settings → Models**: add API keys, sign in with ChatGPT, or use Claude Code. Save several provider profiles and export/import them.

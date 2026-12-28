@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="ดาวน์โหลด" src="https://img.shields.io/badge/download-v0.77.0%20alpha-4f6ef7?style=flat-square"></a>
+  <a href="https://github.com/Vixort/Humantic-Agent/releases/latest"><img alt="ดาวน์โหลด" src="https://img.shields.io/badge/download-v0.82.0%20alpha-4f6ef7?style=flat-square"></a>
   <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-2b2f36?style=flat-square">
   <img alt="ใช้ฟรี" src="https://img.shields.io/badge/price-free-2b2f36?style=flat-square">
   <img alt="ใช้ key ของคุณเอง" src="https://img.shields.io/badge/BYOK-any%20provider-2b2f36?style=flat-square">
@@ -94,6 +94,13 @@
 ## Hand Draw: AI มีพู่กัน
 
 <p align="center">
+  <img src="assets/gifs/vfx.gif" alt="วงเวทย์ สายฟ้า แรงกระแทก ควัน และประกายไฟบนพื้นหิน ทุก texture วาดด้วย Hand Draw" width="100%">
+  <br><sub>VFX texture จากข้อความ: วงเวทย์ สายฟ้า แรงกระแทก ควัน ประกายไฟ และพื้นหิน AI ใน Humantic วาดทั้งหมด เล่นในฉากสาธิตเล็กๆ</sub>
+</p>
+
+**VFX texture สำหรับเกม** flipbook และ sprite sheet, ควัน ไฟ และแสงเรือง, วงเวทย์ที่สมมาตรพอดี และผิววัสดุไร้รอยต่อพร้อม normal, roughness และ metalness map บันทึกเป็น PNG พื้นโปร่งใสในโปรเจกต์
+
+<p align="center">
   <img src="assets/gifs/draw.gif" alt="AI วาดประภาคารตอนกลางคืนทีละเลเยอร์ในแท็บ Hand Draw" width="100%">
   <br><sub>"วาดประภาคารริมทะเลตอนกลางคืน" ภาพค่อยๆ ขึ้นทีละเลเยอร์ และ AI มองงานตัวเองก่อนจบ</sub>
 </p>
@@ -137,7 +144,7 @@ API key จาก DeepSeek, OpenAI, Gemini, OpenRouter, Groq, Mistral, Together,
 
 ## ดาวน์โหลด
 
-**[Humantic 0.77.0 alpha สำหรับ Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
+**[Humantic 0.82.0 alpha สำหรับ Windows 10/11 (x64)](https://github.com/Vixort/Humantic-Agent/releases/latest)**
 
 เป็นรุ่นสาธารณะแรก ยังทดสอบกับเครื่องอื่นน้อย อาจมีจุดสะดุด ตัวติดตั้งยังไม่ได้เซ็นรับรอง SmartScreen อาจเตือน ให้เลือก *More info แล้ว Run anyway* Linux จะตามมา แอปตรวจอัปเดตเองได้และสำรองข้อมูลก่อนติดตั้ง
 
